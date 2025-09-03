@@ -1,0 +1,22 @@
+# env
+.env
+.env.*
+.env.local
+.envrc
+
+# Node / JS
+node_modules/
+dist/
+build/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Misc
+*.log
+.DS_Store
+.vscode/
